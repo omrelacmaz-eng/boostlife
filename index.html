@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Boostlife — Ev & Banyo Ürünleri</title>
+  <meta name="description" content="Boostlife ürünleri: dayanıklı, şık ve kullanışlı. Hemen keşfedin." />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="container">
+    <div class="brand">
+      <div class="logo"><img src="assets/logo.svg" alt="Boostlife Logo"></div>
+      <div>
+        <div style="font-weight:800">Boostlife</div>
+        <div class="small">Quality home essentials</div>
+      </div>
+    </div>
+    <div>
+      <button class="menu-btn" onclick="toggleNav()">☰</button>
+      <nav id="main-nav">
+        <a href="#products">Ürünler</a>
+        <a href="#features">Avantajlar</a>
+        <a href="#contact">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Boostlife — Dayanıklı & Pratik Ev Ürünleri</h1>
+        <p class="lead">Basit, şık ve fonksiyonel ürünler. Taşınabilir banyo paspasları, katlanabilir çözümler ve daha fazlası.</p>
+        <a class="cta" href="#products">Ürünlere Göz At</a>
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+          <a href="#" class="small" id="amazonLink">Amazon Mağazası</a>
+          <a href="#" class="small">Satın Alma Bilgileri</a>
+        </div>
+      </div>
+
+      <div class="container" style="padding:0 18px">
+        <div class="card">
+          <h3 style="margin:0 0 10px 0">Hızlı Öne Çıkanlar</h3>
+          <div class="grid">
+            <div class="card">
+              <img src="assets/placeholder-2.svg" alt="Diatomit Bath Mat 32x20">
+              <div style="font-weight:700;margin-top:8px">Diatomit Bath Mat — 32x20</div>
+              <div class="price">$24.99</div>
+              <div class="small" style="margin-top:8px">Hızlı kuruyan, kaymaz yüzey, doğal malzeme.</div>
+              <a class="small" href="#" rel="nofollow">Amazon'da Gör</a>
+            </div>
+            <div class="card">
+              <img src="assets/placeholder-1.svg" alt="Diatomit Bath Mat 28x17">
+              <div style="font-weight:700;margin-top:8px">Diatomit Bath Mat — 28x17</div>
+              <div class="price">$19.99</div>
+              <div class="small" style="margin-top:8px">Kompakt, seyahat dostu, hafif.</div>
+              <a class="small" href="#" rel="nofollow">Amazon'da Gör</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="container products">
+      <h2>Ürünler</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="assets/placeholder-2.svg" alt="Diatomit Bath Mat 32x20">
+          <div style="font-weight:700;margin-top:8px">Diatomit Bath Mat — 32x20</div>
+          <div class="price">$24.99</div>
+          <p class="small" style="margin-top:8px">Doğal diatomit, su emici yapı ve modern tasarım.</p>
+        </div>
+        <div class="card">
+          <img src="assets/placeholder-1.svg" alt="Diatomit Bath Mat 28x17">
+          <div style="font-weight:700;margin-top:8px">Diatomit Bath Mat — 28x17</div>
+          <div class="price">$19.99</div>
+          <p class="small" style="margin-top:8px">Kompakt boyut, seyahate uygun.</p>
+        </div>
+        <div class="card">
+          <img src="assets/placeholder-1.svg" alt="Boostlife Storage Bag">
+          <div style="font-weight:700;margin-top:8px">Boostlife Storage Bag</div>
+          <div class="price">$12.99</div>
+          <p class="small" style="margin-top:8px">Katlanabilir saklama çantası, dayanıklı malzeme.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="container">
+      <h2>Avantajlar</h2>
+      <div class="features">
+        <div class="card small">Doğal Malzemeler — Kimyasal içermez, hızlı kurur.</div>
+        <div class="card small">Taşınabilir — Hafif ve katlanabilir tasarım.</div>
+        <div class="card small">Kolay Temizlik — Kuru fırça veya nemli bez yeterli.</div>
+        <div class="card small">%100 Memnuniyet — Kullanıcı odaklı destek.</div>
+      </div>
+    </section>
+
+    <section id="contact" class="container" style="padding-bottom:40px">
+      <h2>İletişim</h2>
+      <div style="display:flex;gap:24px;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px">
+          <p class="small">Sorularınız için bize e-posta atın veya aşağıdaki formu doldurun.</p>
+          <p><strong>E-posta:</strong> <a href="mailto:info@boostlife.example">info@boostlife.example</a></p>
+          <p><strong>Instagram:</strong> <a href="#" rel="me">@boostlife</a></p>
+        </div>
+        <div>
+          <form action="mailto:info@boostlife.example" method="post" enctype="text/plain">
+            <input type="text" name="name" placeholder="İsim" required>
+            <input type="email" name="email" placeholder="E-posta" required>
+            <textarea name="message" rows="4" placeholder="Mesaj" required></textarea>
+            <button type="submit">Gönder</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+      <div class="small">© Boostlife — Tüm hakları saklıdır.</div>
+      <div class="small"><a href="#">Kullanım koşulları</a> · <a href="#">Gizlilik</a></div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleNav(){
+      const nav=document.getElementById('main-nav');
+      if(!nav) return;
+      if (getComputedStyle(nav).display === 'none') {
+        nav.style.display='flex'; nav.style.flexDirection='column'; nav.style.gap='12px';
+      } else { nav.style.display='none'; }
+    }
+    // Example: set Amazon link dynamically in one place
+    const AMAZON_STORE_URL = '#'; // buraya gerçek mağaza URL'nizi girin
+    const l = document.getElementById('amazonLink'); if(l) l.href = AMAZON_STORE_URL;
+  </script>
+</body>
+</html>
